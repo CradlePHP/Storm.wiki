@@ -26,8 +26,6 @@
 <a name="api"></a>
 ## API
 
-----
-
 <a name="bind"></a>
 
 ### bind
